@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self';">
+    <title>SecureVault - Your Privacy Protected</title>
+    <meta name="description" content="SecureVault - Demonstrating frontend security mechanisms including encryption, hashing, and secure session management">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card secure-glow">
+            <!-- Logo -->
+            <div class="icon-container">
+                <div class="icon-glow"></div>
+                <svg class="icon-large" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+            </div>
+
+            <!-- Title -->
+            <h1 class="title gradient-text">SecureVault</h1>
+            <p class="subtitle">Your privacy, protected — even in local storage</p>
+
+            <!-- Security Features -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                    </svg>
+                    <span class="feature-text">AES-GCM Encryption</span>
+                </div>
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="16" r="1"></circle>
+                        <rect x="3" y="10" width="18" height="12" rx="2"></rect>
+                        <path d="M7 10V7a5 5 0 0 1 9.9-1"></path>
+                    </svg>
+                    <span class="feature-text">SHA-256 Hashing</span>
+                </div>
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    <span class="feature-text">Secure Sessions</span>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="button-group">
+                <button class="btn btn-primary" onclick="window.location.href='login.html'">Login</button>
+                <button class="btn btn-outline" onclick="window.location.href='signup.html'">Sign Up</button>
+            </div>
+
+            <!-- Educational Note -->
+            <p class="educational-note">
+                Educational demonstration of frontend security mechanisms
+            </p>
+        </div>
+    </div>
+</body>
+</html>
